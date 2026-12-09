@@ -1,6 +1,6 @@
 [package]
 name = "noopi"
-version = "0.0.0"
+version = "0.1.0"
 edition = "2024"
 rust-version = "1.85"
 description = "Pi, the coding agent, with a nushell tool in the place of bash"
