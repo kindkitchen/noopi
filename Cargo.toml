@@ -1,0 +1,17 @@
+[package]
+name = "noopi"
+version = "0.0.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Pi, the coding agent, with a nushell tool in the place of bash"
+license = "MIT"
+repository = "https://github.com/kindkitchen/noopi"
+readme = "README.md"
+keywords = ["pi", "nushell", "agent", "llm", "cli"]
+categories = ["command-line-utilities", "development-tools"]
+include = ["Cargo.toml", "Cargo.lock", "LICENSE", "README.md", "src/**", "runtime/**"]
+
+[package.metadata.binstall]
+pkg-url = "{ repo }/releases/download/v{ version }/{ name }-{ version }-{ target }.tar.gz"
+pkg-fmt = "tgz"
+bin-dir = "{ bin }"

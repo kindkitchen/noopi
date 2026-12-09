@@ -1,0 +1,6 @@
+#!/bin/sh
+# The shell of noopi's nushell tool and `!` commands. Pi starts it as
+# `run -c <command>`, the way it starts `bash -c`. Like `nu -c`, it skips the
+# user's config.nu, env.nu and autoload directories; it loads only the
+# config.nu next to it. exec keeps the process Pi tracks, kills and times out.
+exec nu --config "${0%/*}/config.nu" "$@"
